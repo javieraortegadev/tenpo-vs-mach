@@ -1,0 +1,10 @@
+{
+  "name": "tenpo-vs-machbank",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Presentación caso de estudio Tenpo v/s Machbank — Diplomado UX UC",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  }
+}

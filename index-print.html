@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tenpo v/s Machbank — Identificar la experiencia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script src="deck-stage.js"></script>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<deck-stage>
+
+  <!-- 1 · COVER ------------------------------------------------------ -->
+  <section class="slide cover" data-screen-label="01 Portada">
+    <div class="cover__topbar">
+      <div class="cover__brand">
+        <img src="img/uc_logo.png" alt="Pontificia Universidad Católica de Chile" />
+        <span style="width: 3000px; line-height: 1.45; height: 80px">DIPLOMADO EN ESTRATEGIA DE UX Y PRODUCTO DIGITAL CON IA</span>
+      </div>
+      <div class="cover__meta">
+        <span class="chip chip--ghost">13 · 05 · 2026</span>
+      </div>
+    </div>
+
+    <div class="cover__hero">
+      <div class="cover__eyebrow">
+        <span class="dot dot--g"></span>
+        <span>Caso de estudio · Fintech CL</span>
+      </div>
+      <h1 class="cover__title">
+        <span class="t-tenpo">Tenpo</span>
+        <span class="t-vs"><em>v</em>/<em>s</em></span>
+        <span class="t-mach">Machbank</span>
+      </h1>
+      <p class="cover__sub">
+        Cuando dos apps son gratis, lo único que queda es la <u>relación</u> que diseñan.
+      </p>
+    </div>
+
+    <div class="cover__footer">
+      <div class="cover__authors">
+        <span class="label">Equipo</span>
+        <ul>
+          <li>Javiera Ortega</li>
+          <li>Javiera Navarro</li>
+          <li>Alicia Ascurra</li>
+        </ul>
+      </div>
+      <div class="cover__hint">
+        <kbd>→</kbd> avanzar · <kbd>←</kbd> retroceder · <kbd>F</kbd> fullscreen
+      </div>
+    </div>
+
+    <!-- decorative shapes -->
+    <svg class="cover__deco cover__deco--g" viewBox="0 0 600 800" aria-hidden="true">
+      <path d="M 580 -20 C 700 200 700 500 480 820" fill="none" stroke="#3ee5a8" stroke-width="14" stroke-linecap="round"/>
+    </svg>
+    <svg class="cover__deco cover__deco--p" viewBox="0 0 600 600" aria-hidden="true">
+      <path d="M 100 540 C -40 360 260 200 380 360 S 480 580 240 560 C 90 540 60 420 220 360" fill="none" stroke="#7c4dff" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+  </section>
+
+  <!-- 2 · AGENDA ----------------------------------------------------- -->
+  <section class="slide agenda" data-screen-label="02 Agenda">
+    <header class="page__head">
+      <span class="page__num">01</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Lo que vamos a recorrer</span>
+    </header>
+
+    <h2 class="page__title">Cuatro preguntas, dos marcas, una <em>tesis</em>.</h2>
+
+    <ol class="agenda__list">
+      <li class="agenda__item" data-go="3">
+        <span class="agenda__n">02</span>
+        <div>
+          <h3>Conocer a los dos jugadores</h3>
+          <p>Tenpo y Machbank, lado a lado.</p>
+        </div>
+      </li>
+      <li class="agenda__item" data-go="5">
+        <span class="agenda__n">03</span>
+        <div>
+          <h3>¿Cuál es la oferta explícita?</h3>
+          <p>Qué dicen las homes y a quién le hablan.</p>
+        </div>
+      </li>
+      <li class="agenda__item" data-go="6">
+        <span class="agenda__n">04</span>
+        <div>
+          <h3>¿Qué experiencia están diseñando?</h3>
+          <p>Jerarquía visual y promesa emocional.</p>
+        </div>
+      </li>
+      <li class="agenda__item" data-go="7">
+        <span class="agenda__n">05</span>
+        <div>
+          <h3>¿Dónde ocurre realmente el valor?</h3>
+          <p>El momento exacto en que el usuario lo siente.</p>
+        </div>
+      </li>
+      <li class="agenda__item" data-go="8">
+        <span class="agenda__n">06</span>
+        <div>
+          <h3>¿Y si baja el precio pero empeora la UX?</h3>
+          <p>Stress-test a cada propuesta.</p>
+        </div>
+      </li>
+      <li class="agenda__item" data-go="9">
+        <span class="agenda__n">07</span>
+        <div>
+          <h3>Insight principal</h3>
+          <p>Lo que el diseño está realmente diciendo.</p>
+        </div>
+      </li>
+    </ol>
+
+    <p class="agenda__hint" style="opacity: 0">
+</p>
+  </section>
+
+  <!-- 3 · TENPO INTRO ------------------------------------------------ -->
+  <section class="slide brand brand--tenpo" data-screen-label="03 Tenpo">
+    <header class="page__head">
+      <span class="page__num">02</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">El primer jugador</span>
+    </header>
+
+    <div class="brand__grid">
+      <div class="brand__intro">
+        <span class="brand__tag" style="--c:#0fb37a">TENPO</span>
+        <h2 class="brand__title">El primer<br/><em>neobanco</em> de Chile.</h2>
+        <ul class="brand__bullets">
+          <li><strong>Cuenta digital</strong>, cashback y tarjetas.</li>
+          <li>Promociones y rapidez en el primer scroll.</li>
+          <li>Tono cercano, oscuro, energético.</li>
+        </ul>
+        <div class="brand__palette">
+          <span class="sw" style="background:#0a0f0d"></span>
+          <span class="sw" style="background:#3ee5a8"></span>
+          <span class="sw" style="background:#0fb37a"></span>
+          <span class="sw" style="background:#f3f3f5"></span>
+        </div>
+      </div>
+      <figure class="brand__visual">
+        <img src="img/tenpo_visuals.png" alt="Capturas del sitio de Tenpo: home, Tarjeta Control y Financracia." />
+        <figcaption>Capturas oficiales · tenpo.cl</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 4 · MACHBANK INTRO --------------------------------------------- -->
+  <section class="slide brand brand--mach" data-screen-label="04 Machbank">
+    <header class="page__head">
+      <span class="page__num">02</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">El segundo jugador</span>
+    </header>
+
+    <div class="brand__grid">
+      <div class="brand__intro">
+        <span class="brand__tag" style="--c:#7c4dff">MACHBANK</span>
+        <h2 class="brand__title">Banca digital<br/><em>simple y segura</em>.</h2>
+        <ul class="brand__bullets">
+          <li>Pagos, transferencias y control financiero.</li>
+          <li>Respaldo de BCI: confianza por defecto.</li>
+          <li>Tono claro, ordenado, racional.</li>
+        </ul>
+        <div class="brand__palette">
+          <span class="sw" style="background:#ffffff;border:1px solid #ddd"></span>
+          <span class="sw" style="background:#e9e3ff"></span>
+          <span class="sw" style="background:#7c4dff"></span>
+          <span class="sw" style="background:#3a1d99"></span>
+        </div>
+      </div>
+      <figure class="brand__visual">
+        <img src="img/mach_visuals.png" alt="Capturas del sitio de Machbank: home, JetSMART, productos y descarga." />
+        <figcaption>Capturas oficiales · machbank.cl</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 5 · Q1 — OFERTA EXPLÍCITA -------------------------------------- -->
+  <section class="slide question" data-screen-label="05 Q1 Oferta">
+    <header class="page__head">
+      <span class="page__num">03</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Pregunta 1 de 4</span>
+    </header>
+
+    <h2 class="question__title">¿Cuál es la <em>oferta explícita</em>?</h2>
+
+    <div class="q-toggle" data-toggle="q1">
+      <button class="q-toggle__btn is-on" data-side="both">Ambos</button>
+      <button class="q-toggle__btn" data-side="tenpo">Solo Tenpo</button>
+      <button class="q-toggle__btn" data-side="mach">Solo MACH</button>
+    </div>
+
+    <div class="vs" data-vs="q1">
+      <article class="vs__card vs__card--tenpo" data-side="tenpo">
+        <header>
+          <span class="vs__brand">TENPO</span>
+          <span class="vs__seg">Millennials · Gen&nbsp;Z · bancarizados parciales</span>
+        </header>
+        <p class="vs__quote">
+          "El primer neobanco de Chile", enfocado en <b>cuenta digital</b>, <b>cashback</b>, tarjetas y beneficios inmediatos.
+        </p>
+        <p class="vs__detail">La home prioriza <b>promociones</b> y <b>rapidez</b>.</p>
+        <div class="vs__chips">
+          <span class="chip chip--g">cashback</span>
+          <span class="chip chip--g">promos</span>
+          <span class="chip chip--g">rapidez</span>
+        </div>
+      </article>
+
+      <div class="vs__sep" aria-hidden="true">v/s</div>
+
+      <article class="vs__card vs__card--mach" data-side="mach">
+        <header>
+          <span class="vs__brand">MACHBANK</span>
+          <span class="vs__seg">Personas que priorizan rapidez · usuarios digitales prácticos</span>
+        </header>
+        <p class="vs__quote">
+          "Banca digital simple y segura", enfocada en <b>pagos</b>, <b>transferencias</b> y <b>control financiero</b> desde el celular.
+        </p>
+        <p class="vs__detail">La home comunica <b>respaldo</b> y <b>facilidad</b>.</p>
+        <div class="vs__chips">
+          <span class="chip chip--p">respaldo BCI</span>
+          <span class="chip chip--p">facilidad</span>
+          <span class="chip chip--p">control</span>
+        </div>
+      </article>
+    </div>
+
+    <figure class="evidence">
+      <button class="evidence__zoom" aria-label="Ampliar evidencia">⤢</button>
+      <img src="img/q1_visuals.png" alt="Capturas comparativas: Tenpo Tarjeta de Crédito y MACHBANK productos." />
+      <figcaption>Evidencia · capturas tal cual aparecen en los sitios.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 6 · Q2 — EXPERIENCIA ------------------------------------------- -->
+  <section class="slide question" data-screen-label="06 Q2 Experiencia">
+    <header class="page__head">
+      <span class="page__num">04</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Pregunta 2 de 4</span>
+    </header>
+
+    <h2 class="question__title">¿Qué <em>experiencia</em> está diseñando?</h2>
+
+    <div class="q-toggle" data-toggle="q2">
+      <button class="q-toggle__btn is-on" data-side="both">Ambos</button>
+      <button class="q-toggle__btn" data-side="tenpo">Solo Tenpo</button>
+      <button class="q-toggle__btn" data-side="mach">Solo MACH</button>
+    </div>
+
+    <div class="vs" data-vs="q2">
+      <article class="vs__card vs__card--tenpo" data-side="tenpo">
+        <header>
+          <span class="vs__brand">TENPO</span>
+          <span class="vs__seg">Jerarquía visual</span>
+        </header>
+        <p class="vs__quote">Alta presencia de CTAs ("Descargar app", "Abrir cuenta") y beneficios visibles desde el primer scroll. Busca conversión rápida.
+Tono: Humano y personalizado.</p>
+        <p class="vs__detail">
+          <span class="kicker">Experiencia que diseña →</span>
+          Fintech cercana, rápida y accesible. El usuario debe sentir <b>independencia financiera</b> y <b>facilidad inmediata</b>.
+        </p>
+      </article>
+
+      <div class="vs__sep">v/s</div>
+
+      <article class="vs__card vs__card--mach" data-side="mach">
+        <header>
+          <span class="vs__brand">MACHBANK</span>
+          <span class="vs__seg">Jerarquía visual</span>
+        </header>
+        <p class="vs__quote">Jerarquía más ordenada y funcional. La información se presenta de manera estructurada y racional.
+Tono: Directo y práctico</p>
+        <p class="vs__detail">
+          <span class="kicker">Experiencia que diseña →</span>
+          Banca digital confiable y segura. El usuario debe sentir <b>control</b> y <b>tranquilidad</b>.
+        </p>
+      </article>
+    </div>
+
+    <figure class="evidence">
+      <button class="evidence__zoom" aria-label="Ampliar evidencia">⤢</button>
+      <img src="img/q2_visuals.png" alt="Capturas: Únete a la Financracia (Tenpo) y Primeros pasos (MACHBANK)." />
+      <figcaption>Evidencia · capturas tal cual aparecen en los sitios.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 7 · Q3 — VALOR -------------------------------------------------- -->
+  <section class="slide question" data-screen-label="07 Q3 Valor">
+    <header class="page__head">
+      <span class="page__num">05</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Pregunta 3 de 4</span>
+    </header>
+
+    <h2 class="question__title">¿Dónde ocurre <em>realmente</em> el valor?</h2>
+
+    <div class="q-toggle" data-toggle="q3">
+      <button class="q-toggle__btn is-on" data-side="both">Ambos</button>
+      <button class="q-toggle__btn" data-side="tenpo">Solo Tenpo</button>
+      <button class="q-toggle__btn" data-side="mach">Solo MACH</button>
+    </div>
+
+    <div class="vs" data-vs="q3">
+      <article class="vs__card vs__card--tenpo" data-side="tenpo">
+        <header>
+          <span class="vs__brand">TENPO</span>
+          <span class="vs__seg">Palancas emocionales</span>
+        </header>
+        <p class="vs__quote">
+          En la <b>facilidad de uso</b>, onboarding rápido, beneficios visibles y sensación de modernidad. La UX reduce fricción para abrir una cuenta o usar servicios.
+        </p>
+        <div class="vs__levers">
+          <span class="lever lever--g">Recompensa</span>
+          <span class="lever lever--g">Velocidad</span>
+        </div>
+      </article>
+
+      <div class="vs__sep">v/s</div>
+
+      <article class="vs__card vs__card--mach" data-side="mach">
+        <header>
+          <span class="vs__brand">MACHBANK</span>
+          <span class="vs__seg">Palancas emocionales</span>
+        </header>
+        <p class="vs__quote">
+          En la <b>confianza del ecosistema bancario</b>, claridad de funciones y percepción de seguridad respaldada por BCI.
+        </p>
+        <div class="vs__levers">
+          <span class="lever lever--p">Seguridad</span>
+          <span class="lever lever--p">Rapidez</span>
+        </div>
+      </article>
+    </div>
+
+    <figure class="evidence">
+      <button class="evidence__zoom" aria-label="Ampliar evidencia">⤢</button>
+      <img src="img/q3_visuals.png" alt="Capturas: No son puntos es dinero (Tenpo) y productos MACHBANK." />
+      <figcaption>Evidencia · capturas tal cual aparecen en los sitios.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 8 · Q4 — PRECIO vs UX ------------------------------------------ -->
+  <section class="slide question" data-screen-label="08 Q4 Precio UX">
+    <header class="page__head">
+      <span class="page__num">06</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Pregunta 4 de 4</span>
+    </header>
+
+    <h2 class="question__title">¿Y si <em>aumentan los beneficios</em> pero empeora la experiencia?</h2>
+
+    <div class="q-toggle" data-toggle="q4" style="opacity: 0">
+      <button class="q-toggle__btn is-on" data-side="both">Ambos</button>
+      <button class="q-toggle__btn" data-side="tenpo">Solo Tenpo</button>
+      <button class="q-toggle__btn" data-side="mach">Solo MACH</button>
+    </div>
+
+    <div class="vs" data-vs="q4">
+      <article class="vs__card vs__card--tenpo" data-side="tenpo">
+        <header>
+          <span class="vs__brand">TENPO</span>
+          <span class="vs__seg">Diferenciador clave</span>
+        </header>
+        <p class="vs__lever-big">Gamificación del gasto cotidiano</p>
+        <hr/>
+        <p class="vs__quote">
+          <span class="kicker">Stress-test →</span>
+          Sin cashback ni UX fluida, la propuesta <b>colapsa</b> — hay decenas de tarjetas prepago iguales.
+        </p>
+      </article>
+
+      <div class="vs__sep">v/s</div>
+
+      <article class="vs__card vs__card--mach" data-side="mach">
+        <header>
+          <span class="vs__brand">MACHBANK</span>
+          <span class="vs__seg">Diferenciador clave</span>
+        </header>
+        <p class="vs__lever-big">Inversión automática sin fricción cognitiva</p>
+        <hr/>
+        <p class="vs__quote">
+          <span class="kicker">Stress-test →</span>
+          Si el rendimiento baja y la app se complica, pierden su único diferenciador frente a un banco tradicional.
+        </p>
+      </article>
+    </div>
+
+    <figure class="evidence">
+      <button class="evidence__zoom" aria-label="Ampliar evidencia">⤢</button>
+      <img src="img/q4_visuals.png" alt="Capturas: TENPESOS y modal Descarga MACHBANK." />
+      <figcaption>Evidencia · capturas tal cual aparecen en los sitios.</figcaption>
+    </figure>
+  </section>
+
+  <!-- 9 · INSIGHT ---------------------------------------------------- -->
+  <section class="slide insight" data-screen-label="09 Insight">
+    <header class="page__head page__head--light">
+      <span class="page__num">07</span>
+      <span class="page__rule"></span>
+      <span class="page__kicker">Insight principal</span>
+    </header>
+
+    <div class="insight__grid">
+      <div class="insight__main">
+        <span class="insight__eyebrow">INSIGHT PRINCIPAL</span>
+        <h2 class="insight__title">
+          Ambas fintechs son <em>gratis</em>.<br/>
+          Lo que diferencia es el <u>tipo&nbsp;de&nbsp;relación</u> que diseñan.
+        </h2>
+        <p class="insight__body">
+          El diseño de interfaz no es solo estético — es una <b>declaración estratégica</b> sobre qué promesa sostiene la marca cuando el <mark>servicio deja de ser un diferencial.</mark>
+        </p>
+      </div>
+
+      <aside class="insight__cards">
+        <div class="insight__card insight__card--tenpo">
+          <header>
+            <span class="brand-tag">TENPO</span>
+            <span class="icon">⚡</span>
+          </header>
+          <h3>"Te empodero"</h3>
+          <p>Identidad tribal + cashback real.</p>
+          <p>Retiene por <b>pertenencia</b>, pero si la ecuación económica falla, la estética no salva.</p>
+          <span class="insight__pill insight__pill--tenpo">Monetiza por tarjeta</span>
+        </div>
+
+        <div class="insight__card insight__card--mach">
+          <header>
+            <span class="brand-tag brand-tag--p">MACHBANK</span>
+            <span class="icon">🏛</span>
+          </header>
+          <h3>"Te simplifico"</h3>
+          <p>Reemplazo funcional del banco.</p>
+          <p>Retiene por <b>conveniencia</b>, pero si la UX empeora, no hay lealtad que aguante.</p>
+          <span class="insight__pill insight__pill--mach">Monetiza por cuenta</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 10 · CIERRE ---------------------------------------------------- -->
+  <section class="slide closing" data-screen-label="10 Cierre">
+    <div class="closing__inner">
+      <span class="closing__eyebrow" style="opacity: 0">Para llevarse</span>
+      <h2 class="closing__title">
+        Cuando el servicio<br/>
+        deja de ser un diferencial,<br/>
+        <em>la relación</em> es el producto.
+      </h2>
+
+      <ul class="closing__takeaways">
+        <li style="opacity: 0">01 Diseña la promesa, no solo la pantalla.</li>
+        <li style="opacity: 0"><span>02</span> Elegí <b>una palanca emocional</b> y comprometete.</li>
+        <li style="opacity: 0"><span>03</span> Testeá la propuesta <b>sin tu mejor feature</b>: ¿qué queda?</li>
+      </ul>
+
+      <div class="closing__foot">
+        <img src="img/uc_logo.png" alt="Pontificia Universidad Católica de Chile" />
+        <div>
+          <strong>¡Gracias!</strong>
+          <span>Javiera Ortega · Javiera Navarro · Alicia Ascurra</span>
+        </div>
+        <span class="closing__date">13 · 05 · 2026</span>
+      </div>
+    </div>
+
+    <svg class="cover__deco cover__deco--g" viewBox="0 0 600 800" aria-hidden="true">
+      <path d="M 580 -20 C 700 200 700 500 480 820" fill="none" stroke="#3ee5a8" stroke-width="14" stroke-linecap="round"/>
+    </svg>
+    <svg class="cover__deco cover__deco--p" viewBox="0 0 600 600" aria-hidden="true">
+      <path d="M 100 540 C -40 360 260 200 380 360 S 480 580 240 560 C 90 540 60 420 220 360" fill="none" stroke="#7c4dff" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+  </section>
+
+</deck-stage>
+
+<!-- Lightbox for evidence images -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" aria-label="Cerrar">×</button>
+  <img alt="" />
+</div>
+
+<script src="app.js"></script>
+<script>
+(async () => {
+  try { await customElements.whenDefined('deck-stage'); } catch (e) {}
+  const ds = document.querySelector('deck-stage');
+  if (ds) {
+    // Weigh only slide children — same filter as deck-stage.length. Skipping
+    // slotted script/style/template keeps inline Babel/CSS from registering
+    // as stable "content" before the framework has mounted anything.
+    const weigh = () => {
+      let text = 0, media = 0;
+      for (const c of ds.children) {
+        const t = c.tagName;
+        if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEMPLATE') continue;
+        text += (c.textContent || '').trim().length;
+        media += c.querySelectorAll('img,svg,canvas,video').length;
+      }
+      return text + media * 100;
+    };
+    const deadline = Date.now() + 15000;
+    let last = -1, stable = 0;
+    while (Date.now() < deadline) {
+      const n = weigh();
+      if (n > 0 && n === last) { if (++stable >= 2) break; } else { stable = 0; }
+      last = n;
+      await new Promise((r) => setTimeout(r, 250));
+    }
+  }
+  try { await document.fonts.ready; } catch (e) {}
+  setTimeout(() => { try { window.print(); } catch (e) {} }, 200);
+})();
+</script>
+</body>
+</html>
